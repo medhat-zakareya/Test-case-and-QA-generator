@@ -1,0 +1,8 @@
+1. Users must be able to register with an email address and a password of at least 8 characters.
+2. The system shall lock an account after 5 failed login attempts.
+3. Customers can upload a profile photo up to 5 MB in JPG or PNG format.
+4. Admin users should be able to export the order list to CSV quickly.
+5. The checkout page must support card payments and show a clear error when payment fails.
+6. Password reset links must expire after 30 minutes.
+7. The dashboard should be user-friendly and load fast on mobile devices.
+8. Orders can include a maximum number of items per basket.
